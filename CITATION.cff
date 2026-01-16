@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce protocole de recherche ou ces travaux sur l'isomorphisme holographique, merci de les citer comme suit."
+authors:
+  - family-names: "Ouellette"
+    given-names: "Bryan"
+    orcid: "https://orcid.org/0000-0000-0000-0000" # Remplace par ton ORCID si tu en as un
+title: "Le Protocole Ouellette : Framework de Prompting Scientifique et Isomorphisme Holographique AdS/CFT"
+version: 1.0.0
+date-released: 2026-01-16
+url: "https://github.com/quantum-lichen"
